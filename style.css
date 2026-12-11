@@ -1,0 +1,123 @@
+body {
+    background-color: #000000;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #292930;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: yellow;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.home {
+    padding: 60px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home h1 {
+    color: white;
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.home a {
+    display: inline-block;
+    background-color: yellow;
+    color: black;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.home img {
+    width: 400px;
+    height: auto;
+}
+
+.training {
+    background-color: #1b1b21;
+    color: white;
+    padding: 50px 40px;
+}
+
+.training h2 {
+    color: yellow;
+    font-size: 30px;
+}
+
+.training img {
+    width: 400px;
+    height: auto;
+}
+
+.training p {
+    font-size: 18px;
+}
+
+.rules {
+    background-color: #101014;
+    color: white;
+    padding: 50px 40px;
+}
+
+.rules h2 {
+    color: yellow;
+    font-size: 30px;
+}
+
+.rules img {
+    width: 400px;
+    height: auto;
+}
+
+.rules p {
+    font-size: 18px;
+}
+
+.equipment {
+    background-color: #1b1b21;
+    color: white;
+    padding: 50px 40px;
+}
+
+.equipment h2 {
+    color: yellow;
+    font-size: 30px;
+}
+
+.equipment img {
+    width: 400px;
+    height: auto;
+}
+
+.equipment p {
+    font-size: 18px;
+}
+
+footer {
+    background-color: #292930;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
